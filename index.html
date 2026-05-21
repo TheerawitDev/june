@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Summer Calendar ☀️ June 2026</title>
+    <meta name="description" content="Click dates to turn them red, copy the browser URL, and share availability instantly with friends.">
+    
+    <!-- Design System Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Centered Glassmorphic Calendar Card -->
+    <div class="calendar-card">
+        
+        <!-- Header Month Title -->
+        <div class="calendar-header">
+            <h1 class="month-title">June 2026</h1>
+        </div>
+
+        <!-- Weekday Headers -->
+        <div class="calendar-weekdays">
+            <div class="weekday">Mon</div>
+            <div class="weekday">Tue</div>
+            <div class="weekday">Wed</div>
+            <div class="weekday">Thu</div>
+            <div class="weekday">Fri</div>
+            <div class="weekday">Sat</div>
+            <div class="weekday">Sun</div>
+        </div>
+
+        <!-- Days Grid (Mon=0 offset padding + 30 days of June) -->
+        <div class="calendar-grid" id="calendar-grid-container">
+            <!-- Day divs dynamically rendered by app.js -->
+        </div>
+
+        <!-- Sleek and Minimalist Caption -->
+        <div class="caption">
+            Tap dates to toggle red (not free).<br>
+            Copy the browser address bar URL to share plans!
+        </div>
+
+    </div>
+
+    <!-- Floating Hash Synced Alert -->
+    <div class="toast-alert" id="toast-alert">
+        Schedules loaded from share link! 🚀
+    </div>
+
+    <!-- Core Controller -->
+    <script src="app.js"></script>
+</body>
+</html>
